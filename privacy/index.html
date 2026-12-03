@@ -17,7 +17,7 @@
   </header>
   <main>
     <section class="hero">
-      <p class="eyebrow">Privacy policy · Effective 18 November 2026</p>
+      <p class="eyebrow">Privacy policy · Effective 4 December 2026</p>
       <h1>Activity with friends,<br><span class="accent">privacy by design.</span></h1>
       <p class="hero-copy">This policy explains how MoveRally collects, uses, shares and protects information when you use the mobile application.</p>
     </section>
@@ -37,12 +37,13 @@
             <li><strong>Fitness information you authorise:</strong> steps, workout type, workout start and end times, duration, active calories, source application and daily active-day qualification.</li>
             <li><strong>Social fitness information:</strong> private-group membership, group names, invitation state, challenge titles and descriptions, participation, scores, ranks and achievements.</li>
             <li><strong>Safety information:</strong> blocked-member relationships and reports, including the selected reason, optional details and a snapshot of the reported content.</li>
-            <li><strong>Technical information:</strong> activity sync status. If remote notifications are enabled in a future version, MoveRally may also store a device push-notification token and platform.</li>
+            <li><strong>Technical information:</strong> activity sync status, app platform and a device push-notification token when you enable server-delivered notifications.</li>
           </ul>
         </section>
         <section>
-          <h2>3. Apple Health</h2>
+          <h2>3. Apple Health and Health Connect</h2>
           <p>MoveRally requests read-only access to the Apple Health categories you choose, currently steps, workouts and active energy. MoveRally does not write information to Apple Health.</p>
+          <p>On Android, MoveRally requests read-only access to Steps, Exercise and Active Calories through Health Connect. You control the permitted categories and can revoke access in Health Connect.</p>
           <p>Fitness information is used to show your activity, build your charts, calculate leaderboards and score challenges. It is not used for advertising, sold to data brokers or used to make medical decisions.</p>
         </section>
         <section>
@@ -50,14 +51,16 @@
           <ul>
             <li>Authenticate your account and keep it available across devices.</li>
             <li>Display your activity, workouts, progress and achievements.</li>
-            <li>Operate private groups, invitation codes, leaderboards and challenges.</li>
+            <li>Operate private groups, display-name discovery, invitations, leaderboards, challenges and motivational nudges.</li>
             <li>Apply your sharing and notification preferences.</li>
             <li>Protect the service, diagnose sync problems and prevent abuse.</li>
             <li>Comply with applicable legal obligations.</li>
           </ul>
         </section>
         <section>
-          <h2>5. What friends can see</h2>
+          <h2>5. Finding people and what friends can see</h2>
+          <p>When “Let others find me by name” is on, signed-in MoveRally users can search your display name. Search results show your name, an initial and the number of groups you share. They do not show your email address, location or activity. Turn name discovery off in Profile → Privacy &amp; sharing, or restrict invitations to people you already share a group with.</p>
+          <p>Joining through a direct invitation requires your acceptance. Declining is not announced to the inviter. Direct invitations expire after 14 days; shared invitation codes expire after seven days. Blocked users cannot find or invite one another.</p>
           <p>Members of the same private group may see your display name, challenge participation and the activity totals you have chosen to share. You can independently turn sharing off for steps, exercise calories and active days.</p>
           <p>Friends do not receive your email address, source record identifiers, complete Health records or exact workout times through group leaderboards. When a sharing category is off, other members see that score as unavailable.</p>
         </section>
@@ -66,6 +69,8 @@
           <p>MoveRally uses service providers only to operate the application:</p>
           <ul>
             <li><strong>Supabase</strong> provides authentication, database storage and server functions.</li>
+            <li><strong>Resend</strong> delivers account-verification and password-recovery emails using your email address and the authentication email content.</li>
+            <li><strong>Google</strong> provides Health Connect, Google Play distribution and Firebase Cloud Messaging for Android notifications. Firebase is not used for MoveRally account authentication.</li>
             <li><strong>Apple</strong> provides Apple Health, TestFlight, App Store distribution and Apple Push Notification service.</li>
             <li><strong>Expo</strong> provides signed application updates and supporting delivery infrastructure. Update requests may include routine technical information such as the app version, platform and network address needed to deliver the update.</li>
             <li><strong>GitHub Pages</strong> hosts this support and privacy website. The website uses no MoveRally cookies or analytics scripts.</li>
@@ -74,7 +79,7 @@
         </section>
         <section>
           <h2>7. Notifications</h2>
-          <p>If you enable notifications, MoveRally can schedule challenge reminders and weekly summaries on your device. You can change notification categories in MoveRally and revoke device permission in iPhone Settings. This release does not register a push token for server-delivered notifications.</p>
+          <p>If you enable notifications, MoveRally can send group and challenge invitations, updates, achievement alerts and motivational nudges, and schedule reminders on your device. Your push token and notification content are processed through Expo and Apple Push Notification service or Firebase Cloud Messaging to deliver these alerts. Nudge alerts show the sender’s display name and chosen message. Notifications may appear on your device’s lock screen according to your settings. You can change notification categories in MoveRally and revoke permission in iPhone or Android settings.</p>
         </section>
         <section>
           <h2>8. Community safety</h2>
