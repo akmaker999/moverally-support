@@ -20,8 +20,8 @@ const params=new URLSearchParams(location.search),fragment=new URLSearchParams(l
 const raw=(fragment.get('code')||params.get('code')||'').trim().toUpperCase();
 const code=/^[A-F0-9]{8}$/.test(raw)?'MR-'+raw:raw;
 const beta=params.get('app')==='beta',name=beta?'MoveRally Beta':'MoveRally',scheme=beta?'moverally-beta':'moverally';
-const ios=beta?'https://expo.dev/accounts/akapp11s-team/projects/moverally/builds/780abd33-2039-444c-952c-f8b8317d09b9':'https://apps.apple.com/app/id6833279893';
-const android=beta?'https://expo.dev/accounts/akapp11s-team/projects/moverally/builds/e88e541e-0be2-4988-be09-411576d243f5':'https://play.google.com/store/apps/details?id=com.ak.moverally';
+const ios=beta?'https://expo.dev/accounts/akapp11s-team/projects/moverally/builds/43fd3898-76cb-4b43-9e0d-7654bd6fd855':'https://apps.apple.com/app/id6833279893';
+const android=beta?'https://expo.dev/accounts/akapp11s-team/projects/moverally/builds/64619e37-bb71-4103-84f9-c5aea8ec53d5':'https://play.google.com/store/apps/details?id=com.ak.moverally';
 document.getElementById('ios-install').href=ios;document.getElementById('ios-install').textContent=beta?'Install iPhone Beta':'Get MoveRally for iPhone';
 document.getElementById('android-install').href=android;document.getElementById('android-install').textContent=beta?'Install Android Beta':'Get MoveRally for Android';
 document.getElementById('install-heading').textContent=beta?'Testing MoveRally Beta?':'New to MoveRally?';
